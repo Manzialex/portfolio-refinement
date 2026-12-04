@@ -1,0 +1,134 @@
+
+.experience-section {
+  padding: 100px 0 70px;
+}
+
+.experience-heading {
+  margin-bottom: 45px;
+}
+
+.experience-heading h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 12px 0;
+}
+
+.experience-heading h2 span {
+  color: var(--color-primary);
+}
+
+.experience-heading > p {
+  color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.timeline-heading {
+  font-size: 19px;
+  margin: 0 0 28px;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 42px;
+  bottom: 30px;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.timeline-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  background: var(--color-sidebar);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.timeline-content {
+  flex: 1;
+  min-width: 0;
+  background: var(--color-sidebar);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.timeline-type {
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.timeline-content h3 {
+  font-size: 17px;
+  margin: 12px 0 6px;
+}
+
+.timeline-content h4 {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.timeline-period {
+  display: inline-block;
+  color: var(--color-primary);
+  background: rgba(16, 185, 129, 0.1);
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.timeline-content p {
+  color: var(--color-text-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 15px 0 0;
+}
+
+@media (max-width: 900px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding-top: 70px;
+  }
+
+  .timeline-content {
+    padding: 18px;
+  }
+}

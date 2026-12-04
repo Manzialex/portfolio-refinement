@@ -1,5 +1,6 @@
 import Sidebar from './Sidebar';
 import './MainLayout.css';
+import Footer from './Footer';
 
 function MainLayout({ children }) {
   return (
@@ -8,6 +9,7 @@ function MainLayout({ children }) {
 
       <main className="main-content">
         {children}
+        <Footer />
       </main>
     </div>
   );
