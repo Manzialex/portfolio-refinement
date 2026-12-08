@@ -1,6 +1,6 @@
 import { Button } from "@mantine/core";
 import { IconArrowUpRight, IconMail } from "@tabler/icons-react";
-import "./Hero.css";
+import "../styles/Hero.css";
 
 function Hero() {
   return (

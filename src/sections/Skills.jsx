@@ -5,7 +5,7 @@ import {
   IconGitBranch,
 } from '@tabler/icons-react';
 
-import './Skills.css';
+import '../styles/Skills.css';
 
 const skillCategories = [
   {

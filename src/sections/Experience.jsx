@@ -3,7 +3,7 @@ import {
   IconSchool,
 } from '@tabler/icons-react';
 
-import './Experience.css';
+import '../styles/Experience.css';
 
 const experience = [
   {

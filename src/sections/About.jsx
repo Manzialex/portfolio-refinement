@@ -6,7 +6,7 @@ import {
   IconRocket,
 } from '@tabler/icons-react';
 
-import './About.css';
+import '../styles/About.css';
 
 const highlights = [
   {

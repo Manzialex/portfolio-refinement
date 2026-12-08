@@ -3,7 +3,7 @@ import {
   IconBrandGithub,
 } from '@tabler/icons-react';
 
-import './Projects.css';
+import '../styles/Projects.css';
 
 const projects = [
   {
