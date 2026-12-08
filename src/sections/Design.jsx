@@ -5,7 +5,8 @@ import {
   IconBrandFigma,
 } from '@tabler/icons-react';
 
-import '../styles/Design.css ';
+
+import '../styles/Design.css';
 
 const designServices = [
   {

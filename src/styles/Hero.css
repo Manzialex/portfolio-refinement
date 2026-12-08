@@ -12,9 +12,9 @@
   align-items: center;
   gap: 9px;
   margin-bottom: 35px;
-  padding: 9px 14px;
+  padding: 10px 14px;
   border-radius: 30px;
-   background: rgba(16, 185, 129, 0.1);
+  background: rgba(16, 185, 129, 0.1);
   border: 1px solid #263d3b;
   color: var(--color-primary);
   font-size: 12px;
