@@ -8,7 +8,8 @@ import {
 
 import { TextInput, Textarea, Button } from '@mantine/core';
 
-import './Contact.css';
+// import './Contact.css';
+import '../styles/Contact.css';
 
 function Contact() {
   return (

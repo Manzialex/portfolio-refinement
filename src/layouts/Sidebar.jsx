@@ -6,6 +6,7 @@ import {
   IconPalette,
   IconTimeline,
   IconMail,
+  IconX,
 } from '@tabler/icons-react';
 import './Sidebar.css';
 
@@ -19,9 +20,19 @@ const navigationItems = [
   { label: 'Contact', icon: IconMail, href: '#contact' },
 ];
 
-function Sidebar() {
+function Sidebar({ isOpen, onClose }) {
   return (
-    <aside className="sidebar">
+    <aside
+     id="portfolio-sidebar"
+     className={`sidebar ${isOpen ? 'sidebar-open' : ''}`}>
+      <button 
+      type="button"
+      className="sidebar-close-button"
+      aria-label="Close navigation menu"
+      onClick={onClose}
+      >
+        <IconX size={23} />
+      </button>
       <div className="sidebar-profile">
         <img
           src="/profile-img.jpeg"
@@ -33,7 +44,7 @@ function Sidebar() {
         <p>Frontend Developer & UI/UX Designer</p>
       </div>
 
-      <nav className="sidebar-navigation">
+      <nav className="sidebar-navigation" aria-label="Main navigation">
         {navigationItems.map((item) => {
           const Icon = item.icon;
 
@@ -42,6 +53,7 @@ function Sidebar() {
               href={item.href}
               className="nav-link"
               key={item.label}
+              onClick={onClose}
             >
               <Icon size={19} stroke={1.8} />
               <span>{item.label}</span>
