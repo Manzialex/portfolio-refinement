@@ -172,6 +172,11 @@
   }
 
   .hero-visual {
-    align-items: flex-start;
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .availability {
+    margin-bottom: 16px;
   }
 }

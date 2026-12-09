@@ -86,6 +86,7 @@
     transform: translateX(-100%);
     z-index: 120;
     transition: transform 0.3s ease;
+    overflow-y: auto;
   }
 
   .sidebar.sidebar-open {

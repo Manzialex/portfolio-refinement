@@ -14,7 +14,7 @@ function MainLayout({ children }) {
     <div className="portfolio-layout">
       <header className="mobile-header">
         <span className="mobile-brand">
-          <span>.</span>
+          Manzi<span>.</span>
         </span>
 
         <button
